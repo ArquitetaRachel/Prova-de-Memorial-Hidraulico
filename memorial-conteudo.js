@@ -110,9 +110,10 @@ window.conteudoMemorial = `<h1>MEMORIAL DESCRITIVO DE INSTALAÇÕES HIDRÁULICAS
 <h3>4.1 Identificação dos aparelhos sanitários</h3>
 <p>Inicialmente, foram identificados os aparelhos sanitários e os pontos de utilização presentes no projeto hidráulico.</p>
 <p>Os pesos relativos foram atribuídos conforme a tabela de referência utilizada no método de dimensionamento.</p>
+
 <table>
-<thead><tr><th>Aparelho</th><th>Quantidade</th><th>Peso unitário</th><th>Peso total</th></tr></thead>
-<tbody><tr><td>Lavatório</td><td></td><td></td><td></td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td></td></tr></tbody>
+<tbody><tr><td>Aparelho</td><td>Quantidade</td><td>Peso unitário</td><td>Peso total</td></tr>
+<tr><td>Lavatório</td><td></td><td></td><td></td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td></td></tr></tbody>
 </table>
 
 <h3>4.2 Determinação dos pesos por trecho</h3>
@@ -123,9 +124,10 @@ window.conteudoMemorial = `<h1>MEMORIAL DESCRITIVO DE INSTALAÇÕES HIDRÁULICAS
 <h3>4.3 Determinação dos diâmetros</h3>
 <p>Após a determinação da vazão provável, foi realizada a consulta ao Ábaco Luneta para identificação do diâmetro correspondente a cada trecho da tubulação.</p>
 <p>Os diâmetros encontrados foram registrados e comparados com os diâmetros comerciais disponíveis, considerando as orientações do método e as especificações do projeto.</p>
+
 <table>
-<thead><tr><th>Trecho</th><th>Soma dos pesos</th><th>DN encontrado</th><th>DN adotado</th></tr></thead>
-<tbody><tr><td>Reservatório – distribuição</td><td></td><td></td><td></td></tr><tr><td>Trecho A – B</td><td></td><td></td><td></td></tr><tr><td>Trecho B – C</td><td></td><td></td><td></td></tr><tr><td>Trecho C – D</td><td></td><td></td><td></td></tr></tbody>
+<tbody><tr><td>Trecho</td><td>Soma dos pesos</td><td>DN encontrado</td><td>DN adotado</td></tr>
+<tr><td>Reservatório – distribuição</td><td></td><td></td><td></td></tr><tr><td>Trecho A – B</td><td></td><td></td><td></td></tr><tr><td>Trecho B – C</td><td></td><td></td><td></td></tr><tr><td>Trecho C – D</td><td></td><td></td><td></td></tr></tbody>
 </table>
 <p>Os trechos acima são exemplos de organização. A identificação real deverá corresponder ao traçado da instalação.</p>
 
